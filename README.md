@@ -1,6 +1,6 @@
 # 🛡️ Bloqueador de anuncios a nivel de red con Raspberry Pi 4 y Pi-hole
 
-Proyecto práctico de redes y administración básica de Linux cuyo objetivo es **bloquear anuncios y rastreadores a nivel DNS** (empezando por el móvil Android de mi madre) usando una Raspberry Pi 4 como servidor doméstico.
+Proyecto práctico de redes y administración básica de Linux cuyo objetivo es bloquear anuncios y rastreadores a nivel DNS en los dispositivos de mi red doméstica usando una Raspberry Pi 4 como servidor casero.
 
 ---
 
