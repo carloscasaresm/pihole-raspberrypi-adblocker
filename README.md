@@ -38,8 +38,8 @@ Quería resolver un problema real en casa —eliminar la publicidad invasiva en 
 
 ## 📊 Resultados iniciales
 En las primeras pruebas de navegación y uso de apps en Android:
-- **Consultas bloqueadas:** **37,2%** (279 de 750 peticiones bloqueadas)
-- **Uso de memoria RAM en la Raspberry Pi 4:** **1,5%**
+- **Consultas bloqueadas:** **38,9%** (1.362 de 3.504 peticiones bloqueadas)
+- **Uso de memoria RAM en la Raspberry Pi 4:** **1,4%**
 
 <img width="1901" height="863" alt="image" src="https://github.com/user-attachments/assets/2ac84763-e698-4b2a-b407-9420f5713c61" />
 
